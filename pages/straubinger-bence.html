@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event Days</title>
+</head>
+<body>
+  <h1>Event Day</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Day</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    const address = "../data/events.json";
+
+    async function load() {
+      const response = await fetch(address);
+      const list = await response.json();
+      const tbody = document.getElementById("rows");
+
+      for (let i = 0; i < list.length; i++) {
+        console.log(i)
+        const row = document.createElement("tr");
+
+        const eventName = document.createElement("td");
+        eventName.textContent = list[i].title;
+        row.appendChild(eventName);
+
+        const eventDays = document.createElement("td");
+        eventDays.textContent = list[i].date_start.split("T")[0].replaceAll("-",".");
+        row.appendChild(eventDays);
+
+        tbody.appendChild(row);
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>
