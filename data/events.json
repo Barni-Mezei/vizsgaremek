@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Cinema with friends",
+        "description": "Going to the cinema with mz friend group to watch Kung Fu Panda 2",
+        "date_start": "2026-11-01T00:00:00.000Z",
+        "date_end":   "2026-12-04T00:00:00.000Z"
+    },
+    {
+        "title": "Lasertag",
+        "description": "Since it's my birthday, lets go and play lasertag",
+        "date_start": "2026-08-08T00:00:00.000Z",
+        "date_end":   "2026-08-14T00:00:00.000Z"
+    },
+    {
+        "title": "Christmas gathering",
+        "description": "Let the whole family gather in December to celebrate Christmas together",
+        "date_start": "2026-12-24T00:00:00.000Z",
+        "date_end":   "2026-12-25T00:00:00.000Z"
+    }
+]
